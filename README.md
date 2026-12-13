@@ -4,17 +4,19 @@ A free Mac app for making vertical (9:16) Instagram, TikTok and YouTube Shorts v
 
 ## ⬇️ Download
 
-**[Download DAW Content Recorder (zip)](https://github.com/ajenez/daw-content-recorder-releases/releases/latest/download/DAWContentRecorder.zip)**
+**[Download DAW Content Recorder](https://github.com/ajenez/daw-content-recorder-releases/releases/latest/download/DAWContentRecorder.dmg)**
 
 Requires macOS 14 Sonoma or later, on Apple silicon or Intel. The app tells you when a new version is out.
 
 ## Install
 
-1. Open the downloaded **DAWContentRecorder.zip** to unzip it. (Safari usually does this for you.)
-2. Drag **DAW Content Recorder** into your **Applications** folder.
-3. Double-click it. macOS asks if you're sure you want to open an app downloaded from the internet. Click **Open**. (It's signed and notarized by Apple.)
+1. Open the downloaded **DAWContentRecorder.dmg**. A window opens.
+2. Drag **DAW Content Recorder** onto the **Applications** folder next to it.
+3. Open the app from **Applications**. macOS asks if you're sure you want to open an app downloaded from the internet. Click **Open**. (It's signed and notarized by Apple.)
 4. Allow **Camera** and **Microphone** when asked.
 5. For **Screen & System Audio Recording**, macOS sends you to System Settings. Turn on DAW Content Recorder there, then **quit and reopen** the app (macOS requires this).
+
+To update, do the same with the new version and click **Replace** when asked.
 
 ## Set up Logic
 
