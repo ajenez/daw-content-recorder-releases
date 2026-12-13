@@ -28,6 +28,7 @@ Record-arm a track with your mic and turn on **input monitoring**, so Logic's au
    - Everything Logic opens shows: plugin windows, the on-screen keyboard, the mixer. The picture follows Logic's window if you move it.
    - **Add app** (the violet button at the top right of the preview) adds another music app, like Splice, when it's over Logic. Its sound is recorded too. Only music apps are listed, and nothing is added until you pick it.
 2. Click the **bottom half** to pick your camera and mic. With a 2-input interface (like a Scarlett 2i2), leave **Mic input** on **Auto**.
+   - **Preview as** Reels, TikTok or Shorts (above the preview) draws that app's buttons and captions over your shot. Check it before you record so your face isn't hidden behind them.
 3. Press **Record Take** (⇧⌘R).
    - When you click into Logic, the app shrinks to a small floating widget with **Pause**, **Mark** ⭐ and **Stop**. Drag it anywhere. It never shows up in your video.
    - Hit **Mark** right after something good happens and you'll get a clip around that moment.
@@ -35,11 +36,10 @@ Record-arm a track with your mic and turn on **input monitoring**, so Logic's au
 5. Open the **Library** tab (⌘2):
    - **Edit Full Take** at the top opens the whole take in the editor, to cut it down yourself.
    - **Pre-made clips** below are clips the app cut for you, plus a ⭐ **Your mark** clip for each moment you marked. Click one to preview it, **Edit** to make it yours. **Remake** picks different moments.
-   - **Preview as** Instagram, TikTok or YouTube shows that app's buttons over your video, so you can see what they'll cover.
-6. In the **editor**, a timeline along the bottom shows the video, Logic's and your voice's levels, and captions:
+6. In the **editor**, a timeline along the bottom shows the video, Logic's and your voice's levels, and captions. The tools are tabs at the top of the right-hand panel (drag its edge to resize it):
    - **Split** (⌘B) cuts at the playhead. Drag a piece to move it, drag its edges to trim. **Snap to beat** keeps cuts on Logic's beat.
-   - **Words** lists everything you said. Select words and press Delete to cut them out of the video.
+   - **Words** shows what you said, one line per phrase with its time, following along as it plays. Click a word to jump there. Select words and press Delete to cut them; cut words stay crossed out, so click one to bring it back. Pauses of 2 seconds or more show on their own line, and you can cut those too.
    - **Captions** burns in what you say (fix misheard words there). **Text** adds a hook at the top.
-   - **Export** (⌘E) saves a 1080×1920 MP4 next to the take.
+   - **Export…** (⌘E) asks where to save a 1080×1920 MP4. It starts in `Movies/DAW Content Recorder/Exports`.
 
 Takes are saved in `Movies/DAW Content Recorder` (change it under **Takes › Change…**). To delete takes, select them in the Library and press Delete. They go to the Trash.
