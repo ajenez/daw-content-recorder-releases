@@ -28,7 +28,8 @@ Record-arm a track with your mic and turn on **input monitoring**, so Logic's au
    - Everything Logic opens shows: plugin windows, the on-screen keyboard, the mixer. The picture follows Logic's window if you move it.
    - **Add app** (the violet button at the top right of the preview) adds another music app, like Splice, when it's over Logic. Its sound is recorded too. Only music apps are listed, and nothing is added until you pick it.
 2. Click the **bottom half** to pick your camera and mic. With a 2-input interface (like a Scarlett 2i2), leave **Mic input** on **Auto**.
-   - **Preview as** Reels, TikTok or Shorts (above the preview) draws that app's buttons and captions over your shot. Check it before you record so your face isn't hidden behind them.
+   - **Preview as** Instagram Reels, TikTok or YouTube Shorts (above the preview) draws that app's buttons and captions over your shot. Check it before you record so your face isn't hidden behind them.
+   - **Drag** the top or bottom of the preview to move your Logic window or camera, and **pinch** to zoom in or out. **Reset** puts it back. Drag the **handle** on the line between them to change the split.
 3. Press **Record Take** (⇧⌘R).
    - When you click into Logic, the app shrinks to a small floating widget with **Pause**, **Mark** ⭐ and **Stop**. Drag it anywhere. It never shows up in your video.
    - Hit **Mark** right after something good happens and you'll get a clip around that moment.
