@@ -37,9 +37,10 @@ Record-arm a track with your mic and turn on **input monitoring**, so Logic's au
    - **Edit Full Take** at the top opens the whole take in the editor, to cut it down yourself.
    - **Pre-made clips** below are clips the app cut for you, plus a ⭐ **Your mark** clip for each moment you marked. Click one to preview it, **Edit** to make it yours. **Remake** picks different moments.
 6. In the **editor**, a timeline along the bottom shows the video, Logic's and your voice's levels, and captions. The tools are tabs at the top of the right-hand panel (drag its edge to resize it):
-   - **Split** (⌘B) cuts at the playhead. Drag a piece to move it, drag its edges to trim. **Snap to beat** keeps cuts on Logic's beat.
+   - **Split** (⌘B) cuts at the playhead. Drag a piece to move it, drag its edges to trim. **Snap to beat** (S) keeps cuts on Logic's beat, and **Drums in** marks where the drums come in.
+   - Pinch with two fingers on your trackpad to zoom the timeline. Space plays and pauses, Delete cuts, ⌘Z and ⇧⌘Z undo and redo.
    - **Words** shows what you said, one line per phrase with its time, following along as it plays. Click a word to jump there. Select words and press Delete to cut them; cut words stay crossed out, so click one to bring it back. Pauses of 2 seconds or more show on their own line, and you can cut those too.
    - **Captions** burns in what you say (fix misheard words there). **Text** adds a hook at the top.
    - **Export…** (⌘E) asks where to save a 1080×1920 MP4. It starts in `Movies/DAW Content Recorder/Exports`.
 
-Takes are saved in `Movies/DAW Content Recorder` (change it under **Takes › Change…**). To delete takes, select them in the Library and press Delete. They go to the Trash.
+Takes are saved in `Movies/DAW Content Recorder` (change it under **Takes › Change…**). To rename a take, select it in the Library and press Return (or click the pencil by its title). Its folder and the exports named after it are renamed too. To delete takes, select them in the Library and press Delete. They go to the Trash.
